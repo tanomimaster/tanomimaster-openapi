@@ -3933,7 +3933,7 @@ components:
         estimated_delivery_duration:
           type: integer
           nullable: true
-          description: '目安納期日数'
+          description: '通常納期日数'
           example: 3
         use_gas_type_master:
           type: boolean
@@ -3987,7 +3987,7 @@ components:
         estimated_delivery_duration:
           type: integer
           nullable: true
-          description: '目安納期日数'
+          description: '通常納期日数'
           example: 3
         use_gas_type_master:
           type: boolean
@@ -4051,7 +4051,7 @@ components:
         estimated_delivery_duration:
           type: integer
           nullable: true
-          description: '目安納期日数'
+          description: '通常納期日数'
           example: 3
         use_gas_type_master:
           type: boolean
@@ -4116,7 +4116,7 @@ components:
         estimated_delivery_duration:
           type: integer
           nullable: true
-          description: '目安納期日数'
+          description: '通常納期日数'
           example: 3
         use_gas_type_master:
           type: boolean
@@ -4618,7 +4618,7 @@ components:
           example: 90000
         estimated_delivery_duration:
           type: integer
-          description: 目安納期日数
+          description: 通常納期日数
           example: 3
         shipping_status:
           type: string
@@ -4632,7 +4632,7 @@ components:
           type: string
           nullable: true
           format: date
-          description: 納期目安
+          description: 納品日
           example: '2022-06-03'
         number_of_items:
           type: integer
@@ -4683,7 +4683,7 @@ components:
           type: string
           nullable: true
           format: date
-          description: 納期目安
+          description: 通常納期
           example: '2022-06-03'
         official_estimated_delivery_date:
           type: string
@@ -5114,7 +5114,7 @@ components:
         desired_delivery_date:
           type: string
           format: date
-          description: "希望納期日。指定しない場合、タノミマスター算出する納期目安を設定。(フォーマット: `yyyy-mm-dd`)"
+          description: "希望納期日。指定しない場合、タノミマスターが算出する通常納期を設定。(フォーマット: `yyyy-mm-dd`)"
           example: '2022-06-09'
       required:
         - id
@@ -5210,7 +5210,7 @@ components:
               desired_delivery_date:
                 type: string
                 format: date
-                description: 希望納期. 指定しない場合、タノミマスター算出する納期目安を設定
+                description: 希望納期. 指定しない場合、タノミマスターが算出する通常納期を設定
               shipping_postcode:
                 type: string
               shipping_city:
