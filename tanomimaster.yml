@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  version: v3.15.0
+  version: v3.14.1
   title: Tanomimaster REST API Specification
   description: |
     タノミマスターのREST APIサービスの仕様書です。
